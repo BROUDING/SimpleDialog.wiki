@@ -175,7 +175,7 @@
 
 
 
-# Progress Dialog
+# Loading Dialog
 * `.setTitle` is unavailable when you use Progress Dialog
 * `.showProgress` must be set as `true`
 * CancelButton is default
@@ -261,6 +261,39 @@
     <td>-</td>
     <td>null</td>
     <td>Unnecessary (will be dismissed)</td>
+  </tr>
+</table>
+
+
+
+# Selection Dialog
+* default value for paddingLeftDp is 14
+<table>
+<tr>
+    <th>Setter</th>
+    <th>Ex) 1</th>
+    <th>Ex) 2</th>
+    <th>Default value</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td><b>.setContentList(List<String> contentList, @Nullable Int paddingLeftDp)</b></td>
+    <td>.setContentList( listOf("AAAA", "BBB", "CC") )</td>
+    <td>-</td>
+    <td>null</td>
+    <td>contentList cannot be empty</td>
+  </tr>
+  <tr>
+    <td><b>.onSelect(SelectionCallback callback)</b></td>
+    <td>.onSelect(new SelectionCallback {
+                            @Override
+                            public void onSelect(String option) {
+                                // Do something
+                            }
+                        })</td>
+    <td>-</td>
+    <td>null</td>
+    <td>See what user have selected</td>
   </tr>
 </table>
 
